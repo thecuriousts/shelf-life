@@ -114,3 +114,12 @@ That is the feeling Shelf-Life was built to protect and celebrate.
 ## Simple terms
 
 Collection of co-authored, composed books, companions, Guides with the help of Grok that are print-friendly.
+
+## X posts, 2024–2026
+
+Four print-friendly books drawn from public X posts and articles written between 2024 and 2026, in [`x-2024-2026/`](x-2024-2026/). Each book comes as a PDF and as Markdown.
+
+- **Technology — Field Notes from the SI Transition (2024–2026)** — [`book-1-technology.pdf`](x-2024-2026/book-1-technology.pdf) · [Markdown](x-2024-2026/book-1-technology.md)
+- **Politics & Policy** — [`book-2-politics-policy.pdf`](x-2024-2026/book-2-politics-policy.pdf) · [Markdown](x-2024-2026/book-2-politics-policy.md)
+- **Happy Family & Individual** — [`book-3-happy-family.pdf`](x-2024-2026/book-3-happy-family.pdf) · [Markdown](x-2024-2026/book-3-happy-family.md)
+- **Future — Stories from 2075** — [`future-2075-stories.pdf`](x-2024-2026/future-2075-stories.pdf) · [Markdown](x-2024-2026/future-2075-stories.md)
