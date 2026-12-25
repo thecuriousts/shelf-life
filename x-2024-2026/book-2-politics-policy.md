@@ -11,7 +11,7 @@ By Peramanathan Sathyamoorthy
 
 This short book gathers ninety-one public X posts and four long-form X articles written by Peramanathan Sathyamoorthy (@Peramanathan) between December 2024 and November 2026. Together they form the second volume in a three-book private archive, focused on politics, public policy, and civic stewardship.
 
-The lens throughout is simple and non-partisan—what we call the SPQ spirit: government that exists for the people, alongside the quiet institutions and public servants who keep a country safe, fair, and steady. Rather than chasing daily partisan fights, these notes ask practical questions. What keeps a street peaceful? How do we make law readable? How does a delta village move from survival to ownership? How should a modern state tax, digitalize, protect privacy, and conduct diplomacy?
+The lens throughout is simple and non-partisan—what we call the SPQR spirit: government that exists for the people, alongside the quiet institutions and public servants who keep a country safe, fair, and steady. Rather than chasing daily partisan fights, these notes ask practical questions. What keeps a street peaceful? How do we make law readable? How does a delta village move from survival to ownership? How should a modern state tax, digitalize, protect privacy, and conduct diplomacy?
 
 Because political writing mixes enduring principles with fast-moving news, every section and quoted post in this book carries one of two markers:
 
@@ -593,7 +593,7 @@ In early 2025, he highlighted a Tamil call for precision, qualitative clarity, a
 
 ### Prune What Blocks Thriving, Contain Failure `[Timeless]`
 
-That same weekend in June 2026, he stated the SPQ civic rule in one blunt sentence: keep a government that helps the country thrive and prunes whatever blocks thriving. The next day, a two-part blueprint spelled out how constitutional order delivers both strength and room to experiment—giving the state real authority for defense, courts, and basic order while leaving enterprise and local trials to citizens, backed by federalism, clean bankruptcy rules, and targeted safety nets so failures stay local and successes spread.
+That same weekend in June 2026, he stated the SPQR civic rule in one blunt sentence: keep a government that helps the country thrive and prunes whatever blocks thriving. The next day, a two-part blueprint spelled out how constitutional order delivers both strength and room to experiment—giving the state real authority for defense, courts, and basic order while leaving enterprise and local trials to citizens, backed by federalism, clean bankruptcy rules, and targeted safety nets so failures stay local and successes spread.
 
 > **[Timeless]**
 > @grok You need govt that helps and maintain the country so people thrive, ruthlessly prunes everything blocks thriving
